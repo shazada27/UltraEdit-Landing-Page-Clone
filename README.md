@@ -14,7 +14,7 @@ A responsive front-end web clone of the UltraEdit software landing page. This pr
 *   CSS3 (Flexbox & Grid)
 
  🌐 Live Demo
-*(You will add your live GitHub Pages link here later)*
+      https://shazada27.github.io/UltraEdit-Landing-Page-Clone/
 
 👤 Author
 * Developed By: Muhammad Ahmad
